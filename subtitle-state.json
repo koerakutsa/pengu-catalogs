@@ -1,14 +1,14 @@
 {
   "last": [
     "series",
-    "duoplay:10001"
+    "duoplay:10545:ep:11"
   ],
-  "stream_head": "0a381c871a1e15709d3153aea623d13931833310",
+  "stream_head": "5d88dd98f7ace8a49a10b512a042d4c2d54d1cd9",
   "priority_version": 2,
   "urgent": [],
   "missing": 6040,
   "resolved": 0,
   "empty": 300,
   "errors": 0,
-  "ts": 1795899188
+  "ts": 1795957134
 }
