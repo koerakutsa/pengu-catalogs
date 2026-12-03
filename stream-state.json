@@ -4,13 +4,13 @@
   "missing": 338,
   "batch_resolved": 0,
   "batch_external": 0,
-  "batch_empty": 285,
-  "batch_errors": 53,
+  "batch_empty": 332,
+  "batch_errors": 6,
   "last_key": [
     1,
     "err-archive:1229758",
     "movie"
   ],
   "prefer": "duoplay,err",
-  "ts": 1796211717
+  "ts": 1796268376
 }
