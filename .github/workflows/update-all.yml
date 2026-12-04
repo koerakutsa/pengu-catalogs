@@ -1,6 +1,12 @@
 name: Update all Estonian catalogs and streams
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/**'
+      - 'scripts/**'
   schedule:
     - cron: '0 6 * * *'
       timezone: Europe/Tallinn
