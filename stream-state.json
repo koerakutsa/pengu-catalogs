@@ -1,16 +1,16 @@
 {
   "complete": false,
-  "existing": 35870,
-  "missing": 338,
-  "batch_resolved": 0,
+  "existing": 35284,
+  "missing": 435,
+  "batch_resolved": 501,
   "batch_external": 0,
-  "batch_empty": 333,
-  "batch_errors": 5,
+  "batch_empty": 0,
+  "batch_errors": 435,
   "last_key": [
     1,
     "err-archive:1229758",
     "movie"
   ],
   "prefer": "duoplay,err",
-  "ts": 1796419630
+  "ts": 1796424458
 }
