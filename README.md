@@ -47,19 +47,19 @@ puhul näidata päringuviga. Otsing ei kasuta Vercelit ega muud serverit.
 
 ## Uuendamine
 
-`.github/workflows/refresh-catalogs.yml` käivitub iga päev kell 03:25 UTC ja
-käsitsi GitHubi Actionsi lehel. See loeb lähte-API-de inventuuri, uuendab
-katalooge ja episoodide metaandmeid. Kataloogist kadunud kirjed eemaldatakse;
-suure ootamatu kahanemise korral töö katkeb ega avalda poolikut kataloogi.
+`.github/workflows/update-all.yml` käivitub iga päev kell 06:00, 11:00 ja
+15:00 Tallinna aja järgi, käsitsi GitHubi Actionsi lehelt ning siis, kui
+`main`-harus muutuvad `.github/workflows/` või `scripts/` failid. Täisring
+uuendab järjest:
 
-`.github/workflows/generate-streams.yml` käivitub iga päev kell 05:15 UTC ja
-ka käsitsi. See lisab ainult puuduvad otse mängitavad vood ja ERR-i ametlikud
-DRM-lehe lingid. Päringuvead ei kustuta juba avaldatud vastuseid.
+1. kataloogid ja metaandmed;
+2. neljamärgilise Nuvio otsinguindeksi;
+3. mängitavad vood ning ERR-i ametlikud DRM-lingid;
+4. DuoPlay subtiitrid;
+5. ERR-i subtiitrid.
 
-`.github/workflows/generate-search-index.yml` käivitub iga päev kell 04:45 UTC
-ja käsitsi. See uuendab kuni 2000 neljamärgilist otsingufaili korraga ning
-jätkab järgmisel korral pooleli jäänud muudatustest. Kadunud pealkirjade
-otsingufailid eemaldatakse siis, kui neid enam ükski kirje ei kasuta.
-
-DuoPlay HLS-aadressid võivad allika poolel muutuda. GitHub Actionsi viimase
-töö tulemus näitab, kas päevane värskendus õnnestus.
+Kui üks etapp ebaõnnestub, proovivad järgnevad etapid siiski jätkata viimase
+`main`-i seisu põhjal; kogu jooks märgitakse ebaõnnestunuks, kuni kõik
+vajalikud etapid õnnestuvad. Otsinguindeks jätkab pooleli jäänud muudatustest.
+DuoPlay HLS-aadressid võivad allika poolel muutuda. Actionsi viimasest jooksust
+näeb iga etapi tulemust.
