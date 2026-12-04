@@ -196,6 +196,20 @@ def duoplay_unique_max(telecast_id: str, limit: int = 50) -> int:
     return last_unique or (1 if last_url else 0)
 
 
+def duo_season_number(value: object) -> int:
+    """Parse DuoPlay season values, including labels like '2026-2'."""
+    if isinstance(value, bool):
+        return 1
+    if isinstance(value, int):
+        number = value
+    elif isinstance(value, float) and value.is_integer():
+        number = int(value)
+    else:
+        match = re.search(r"(\d+)\s*$", str(value or "").strip())
+        number = int(match.group(1)) if match else 1
+    return number if 0 < number <= 99 else 1
+
+
 def duoplay_videos(telecast_id: str, meta: dict) -> list[dict]:
     """Prefer catchup seasons list; fall back to unique-stream probe."""
     j = http_json(f"{DUO_API}/catchup/{telecast_id}", referer=DUO_SITE + "/")
@@ -208,9 +222,7 @@ def duoplay_videos(telecast_id: str, meta: dict) -> list[dict]:
     seasons = (j or {}).get("seasons") or []
     if seasons:
         for s in seasons:
-            snum = int(s.get("number") or 0)
-            if snum <= 0:
-                snum = 1
+            snum = duo_season_number(s.get("number"))
             ep_ord = 0
             for e in s.get("episodes") or []:
                 eid = e.get("episode_id")
