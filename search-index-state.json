@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6179,
+  "wanted": 6185,
   "pending": 0,
-  "batch_written": 581,
-  "batch_removed": 226,
-  "last_key": "catalog/series/eesti-otsing/search=öökü.json",
-  "ts": 1796424311
+  "batch_written": 21,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=saal.json",
+  "ts": 1796475452
 }
