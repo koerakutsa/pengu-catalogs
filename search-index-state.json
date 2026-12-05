@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6191,
+  "wanted": 6197,
   "pending": 0,
-  "batch_written": 24,
-  "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=väin.json",
-  "ts": 1796493026
+  "batch_written": 15,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=õhtu.json",
+  "ts": 1796505306
 }
