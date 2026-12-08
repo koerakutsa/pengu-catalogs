@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6208,
+  "wanted": 6211,
   "pending": 0,
-  "batch_written": 6,
-  "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=väin.json",
-  "ts": 1796698493
+  "batch_written": 24,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=jutu.json",
+  "ts": 1796742793
 }
