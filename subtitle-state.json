@@ -1,14 +1,14 @@
 {
   "last": [
     "series",
-    "duoplay:8191:ep:38"
+    "duoplay:8235:ep:37"
   ],
-  "stream_head": "e2ad3bfe5700eb088ecc9d062fe9638c7dea48ca",
+  "stream_head": "52699571af01fc66de3d365fbfff94586631aedc",
   "priority_version": 2,
   "urgent": [],
-  "missing": 6477,
-  "resolved": 0,
-  "empty": 300,
+  "missing": 6513,
+  "resolved": 9,
+  "empty": 291,
   "errors": 0,
-  "ts": 1796875693
+  "ts": 1796930384
 }
