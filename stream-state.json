@@ -2,15 +2,15 @@
   "complete": false,
   "existing": 35383,
   "missing": 331,
-  "batch_resolved": 21,
-  "batch_external": 2,
-  "batch_empty": 126,
-  "batch_errors": 205,
+  "batch_resolved": 1,
+  "batch_external": 0,
+  "batch_empty": 326,
+  "batch_errors": 5,
   "last_key": [
     1,
     "err-archive:1229758",
     "movie"
   ],
   "prefer": "duoplay,err",
-  "ts": 1796860713
+  "ts": 1796875511
 }
