@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6205,
+  "wanted": 6178,
   "pending": 0,
-  "batch_written": 3,
-  "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=tere.json",
-  "ts": 1796875455
+  "batch_written": 117,
+  "batch_removed": 33,
+  "last_key": "catalog/series/eesti-otsing/search=öökü.json",
+  "ts": 1796930083
 }
