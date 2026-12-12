@@ -1,14 +1,14 @@
 {
   "last": [
     "series",
-    "duoplay:8329:ep:310"
+    "duoplay:8329:ep:433"
   ],
-  "stream_head": "b3ea20bb15ea8bde2edbc9b75feca3c880ba8f11",
+  "stream_head": "8e28bc1bbc136ab2b51476edcc5b03d03d06614d",
   "priority_version": 2,
   "urgent": [],
-  "missing": 6539,
-  "resolved": 7,
-  "empty": 293,
+  "missing": 6534,
+  "resolved": 1,
+  "empty": 299,
   "errors": 0,
-  "ts": 1797042065
+  "ts": 1797057154
 }
