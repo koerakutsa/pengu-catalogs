@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6153,
+  "wanted": 6156,
   "pending": 0,
-  "batch_written": 156,
-  "batch_removed": 57,
-  "last_key": "catalog/series/eesti-otsing/search=õhtu.json",
-  "ts": 1797379426
+  "batch_written": 3,
+  "batch_removed": 0,
+  "last_key": "catalog/movie/eesti-otsing/search=moem.json",
+  "ts": 1797394384
 }
