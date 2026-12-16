@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6146,
+  "wanted": 6149,
   "pending": 0,
-  "batch_written": 6,
+  "batch_written": 12,
   "batch_removed": 6,
-  "last_key": "catalog/series/eesti-otsing/search=õhtu.json",
-  "ts": 1797449017
+  "last_key": "catalog/series/eesti-otsing/search=veri.json",
+  "ts": 1797457154
 }
