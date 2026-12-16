@@ -1,0 +1,1245 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:03.000
+Järgnevale saatele
+kuvatakse automaatsubtiitrid.
+
+2
+00:00:03.100 --> 00:00:06.525
+Teksti automaatsel tuvastamisel
+võib esineda ebatäpsusi.
+
+3
+00:00:12.560 --> 00:00:16.560
+Kokku said kolm ettevõtlikku last,
+kel on oma äriidee.
+
+4
+00:00:16.840 --> 00:00:20.340
+Eelmises osas uurisime,
+milleks kasutatakse andmeid
+
+5
+00:00:20.340 --> 00:00:23.620
+ja tehisintellekti.
+Tänases osas saame teada,
+
+6
+00:00:23.720 --> 00:00:27.780
+milliseid samme on vaja teha selleks,
+et ideest päris lahenduseni jõuda.
+
+7
+00:00:32.340 --> 00:00:36.920
+Mis on prototüüpimine
+ja miks on seda vaja teha?
+
+8
+00:00:37.360 --> 00:00:41.420
+Prototüüpimine tähendab seda,
+et sa teed valmis oma tootest väga
+
+9
+00:00:41.420 --> 00:00:44.520
+lihtsa ja võib -olla mittetäiusliku
+versiooni ja
+
+10
+00:00:44.620 --> 00:00:48.680
+siis sa lähed inimeste juurde, ütled,
+et siin on meie idee esimene,
+
+11
+00:00:48.760 --> 00:00:52.020
+esimene prototüüp. Palun öelge,
+kas see töötab teie jaoks,
+
+12
+00:00:52.120 --> 00:00:55.160
+mida võiks teha paremini?
+Prototüüpimine on see,
+
+13
+00:00:55.260 --> 00:00:57.340
+et sa võtad oma selle idee,
+
+14
+00:00:57.440 --> 00:01:00.380
+sa teed heas mõttes ta käega
+katsutavaks.
+
+15
+00:01:00.480 --> 00:01:04.459
+Et sa ei pea nagu kõiki suuri asju
+läbi mõtlema, vaid mõtle nagu,
+
+16
+00:01:04.480 --> 00:01:11.080
+mis on selline minimaalne vajalik
+vorm sellest konkreetsest probleemi
+
+17
+00:01:11.080 --> 00:01:13.800
+lahendusest,
+mis sa oled idee näol välja mõelnud
+
+18
+00:01:13.900 --> 00:01:17.420
+ja minimaalsete kuludega teed ära.
+
+19
+00:01:18.300 --> 00:01:21.600
+See ei pea,
+isegi kui niitevaldkonnas see vahel
+
+20
+00:01:21.600 --> 00:01:27.100
+ongi sellise justkui teibi -
+ja kummiliimiga tehtud kokkuasi, aga
+
+21
+00:01:27.100 --> 00:01:29.200
+siis sa näed,
+et see hakkab visualiseerima
+
+22
+00:01:29.300 --> 00:01:33.300
+ja kui isegi tulema kokku ja siis,
+kui sul on päriselt näidata juba
+
+23
+00:01:33.300 --> 00:01:37.360
+midagi lisaks oma sõnadele,
+siis see teeb sinu ideed oluliselt
+
+24
+00:01:37.360 --> 00:01:39.280
+tugevamaks.
+
+25
+00:01:39.380 --> 00:01:44.260
+Füüsilises mõttes näiteks mingisuguse
+masina prototüüp on niisugune makett,
+
+26
+00:01:44.680 --> 00:01:48.860
+mis põhi, põhiliselt näitab ära,
+millest masin või see aparaat koosneb
+
+27
+00:01:48.860 --> 00:01:50.920
+ja kuidas ta töötab,
+nii -öelda põhifunktsioonid
+
+28
+00:01:51.020 --> 00:01:53.580
+ja tarkvaraarenduses on selle nimi
+siis MVP ehk
+
+29
+00:01:53.680 --> 00:01:57.200
+siis minimum viable product ehk siis
+
+30
+00:01:57.300 --> 00:02:00.860
+noh, mis minimaalselt suudab
+selle funktsionaalsuse ära teha,
+
+31
+00:02:00.960 --> 00:02:04.300
+milleks ta nii -öelda loodud on.
+Et prototüüpimine on selline
+
+32
+00:02:04.400 --> 00:02:09.660
+iteratiivne protsess, mille raames me
+siis järjest nagu täiendame,
+
+33
+00:02:09.919 --> 00:02:12.880
+muudame mingisuguse tarkvara lahendus
+ja siis
+
+34
+00:02:12.980 --> 00:02:15.620
+nii -öelda komponente selleks,
+et ta täidaks oma lõplikku eesmärki.
+
+35
+00:02:15.720 --> 00:02:18.539
+Prototüüpimise juures on täiesti
+normaalne, et paljudel nuppu
+
+36
+00:02:18.639 --> 00:02:20.860
+ja asi ei tööta, et on hea,
+kui töötab,
+
+37
+00:02:20.960 --> 00:02:24.140
+aga sugugi mitte alati ei pea.
+
+38
+00:02:24.240 --> 00:02:27.280
+Prototüüpimise,
+prototüüpimisest tooteni on pikk maa,
+
+39
+00:02:27.380 --> 00:02:29.700
+kus tuleb siis üha rohkem
+ja rohkem tegeleda sellega,
+
+40
+00:02:29.800 --> 00:02:32.660
+et asi tegelikult töötaks.
+Tegelikult töötaks niimoodi,
+
+41
+00:02:32.760 --> 00:02:35.260
+et mitte ainult laua peal üks,
+üks kord vajutud nupul ei töötab,
+
+42
+00:02:35.360 --> 00:02:38.120
+teine kord vaid nupu ei tööta,
+vaid et alati töötaks
+
+43
+00:02:38.220 --> 00:02:40.870
+või peaaegu alati töötaks.
+
+44
+00:02:45.720 --> 00:02:49.500
+Lihtsalt väikese moketi valmis.
+Aga kuidas ma teen tarkvara
+
+45
+00:02:49.500 --> 00:02:54.160
+prototüüpi,
+kui ma ei oska isegi veel planeerida?
+
+46
+00:02:54.260 --> 00:02:57.180
+Ma arvan, et tegelikult selleks,
+et sa leiaksid mingi tarkvaralise
+
+47
+00:02:57.280 --> 00:02:59.340
+lahenduse.
+
+48
+00:02:59.440 --> 00:03:02.319
+See pea olema kohe esialgu
+programmeerimine.
+
+49
+00:03:02.419 --> 00:03:05.400
+Et piisab juba sellest,
+et sa visualiseerid arvutis endale
+
+50
+00:03:05.500 --> 00:03:07.880
+oma mõtted ära,
+et selleks võibki olla nagu paint
+
+51
+00:03:07.980 --> 00:03:10.860
+juba alguses ja sealt edasi lähed
+siis Photoshopi
+
+52
+00:03:10.960 --> 00:03:14.200
+ja kasutad erinevaid teisi programme,
+mida sa leiad guugeldamise näo.
+
+53
+00:03:14.300 --> 00:03:17.860
+Et kuidas visuaalselt hakkab välja
+nägema. Mina arvan,
+
+54
+00:03:18.040 --> 00:03:21.340
+et see on osa juba väga heast
+toimivast prototüübist, mida saad
+
+55
+00:03:21.440 --> 00:03:23.980
+siis teistele anda kasutada ja
+siis sa vaatad,
+
+56
+00:03:24.080 --> 00:03:28.940
+kuidas nad vajutavad erinevaid nuppe
+sinu tarkvara lahendus kasutades.
+
+57
+00:03:29.419 --> 00:03:31.920
+Sa saad juba esialgu head
+tagasisidet.
+
+58
+00:03:32.020 --> 00:03:36.680
+Ja seejärel juba saad järgmiseid
+samme ette võtta. Aga kuidas ma tean,
+
+59
+00:03:36.680 --> 00:03:40.520
+et prototüübina õigesti,
+kas siin üldse on mingid reeglid?
+
+60
+00:03:41.580 --> 00:03:44.860
+Milliseid vigu tehakse prototüübi
+või seal?
+
+61
+00:03:44.960 --> 00:03:47.700
+Ma arvan, et kõige suurem viga,
+mida tehakse prototüüpimisel, on see,
+
+62
+00:03:47.800 --> 00:03:49.160
+et antakse alla.
+
+63
+00:03:49.260 --> 00:03:53.560
+See on see, et sa võtad omale plaani,
+sa pead selle ära tegema.
+
+64
+00:03:53.660 --> 00:03:56.720
+Ideedega on hästi lihtne,
+et sa mõtled ideid ja
+
+65
+00:03:56.820 --> 00:03:58.900
+siis sul on hästi tore mõte
+ja seal nendel
+
+66
+00:03:59.000 --> 00:04:02.680
+ka hea meel selles mõttes mõelda.
+No prototüüp, mis osas on see,
+
+67
+00:04:03.220 --> 00:04:05.120
+et kui ta läheb raskeks,
+sa ei tohi ikka alla anda
+
+68
+00:04:05.220 --> 00:04:09.900
+ja sa pead minema lõpuni välja
+ja mõtlema, et nüüd ma pean
+
+69
+00:04:09.900 --> 00:04:13.960
+selle asja tehtud saama.
+Mida ei oska, seda õpid.
+
+70
+00:04:14.060 --> 00:04:16.900
+Kõige tähtsam on ära anna alla.
+
+71
+00:04:17.000 --> 00:04:19.880
+Fireframe 'imiseks on tegelikult
+hästi lihtsad moodused,
+
+72
+00:04:19.980 --> 00:04:23.460
+et sa võid võtta täiesti sellesama
+kaustiku, mis seal on
+
+73
+00:04:23.460 --> 00:04:26.440
+ja sinna joonistada sellised ruudud
+nagu piklikud,
+
+74
+00:04:26.540 --> 00:04:30.700
+võid oma telefoniga võtta
+ja lihtsalt pliiatsiga sinna
+
+75
+00:04:30.700 --> 00:04:34.260
+klutitamata sinna sisse hakata
+joonistama, milline see välja näeb.
+
+76
+00:04:34.360 --> 00:04:36.340
+Ja siis,
+kui sa oled need joonised ära teinud,
+
+77
+00:04:36.440 --> 00:04:40.600
+siis võtad oma telefoni ja laadid,
+laed sinna sellise äpi nagu Marvel,
+
+78
+00:04:41.240 --> 00:04:43.400
+kutsutakse Marvel ja
+siis sa pildistad
+
+79
+00:04:43.500 --> 00:04:45.660
+selle äppiga need üles,
+siis saad panna klikkima need
+
+80
+00:04:45.760 --> 00:04:48.440
+omavahel nagu linkima
+ja see võtab ülitähe aega ja
+
+81
+00:04:48.540 --> 00:04:51.620
+siis saad reaalselt vaadata,
+kuidas sinu äpp töötab hästi
+
+82
+00:04:51.720 --> 00:04:53.600
+lihtsalt,
+et sa ei pea isegi arvutiprogramme
+
+83
+00:04:53.700 --> 00:04:56.220
+ega mitte midagi kasutama.
+Igal prototüübil peab olema mingi
+
+84
+00:04:56.320 --> 00:04:58.400
+kindel eesmärk,
+et miks sa teda ehitad,
+
+85
+00:04:58.500 --> 00:05:01.660
+et kui sa teed prototüübi lihtsalt
+sellepärast ehitada prototüüpi,
+
+86
+00:05:01.760 --> 00:05:04.560
+siis see on nagu sihuke mõttetu,
+aga sa peaks mõtlema,
+
+87
+00:05:04.660 --> 00:05:09.500
+et ma tahan teha prototüübi number
+üks selleks, et näha,
+
+88
+00:05:09.560 --> 00:05:12.320
+kas ma saan sõita kümne kilomeetri
+kaugusele ja siis sa teed ta valmis
+
+89
+00:05:12.420 --> 00:05:14.540
+ja siis sa teed selle katse,
+kas sa said kümne kilomeetri
+
+90
+00:05:14.640 --> 00:05:16.020
+kaugusele ja kui sa said,
+siis saad öelda,
+
+91
+00:05:16.120 --> 00:05:20.400
+et oli edukas prototüüp.
+Füüsilise toote puhul tuleb teha neid
+
+92
+00:05:20.400 --> 00:05:23.460
+prototüüpe ja siis neid katki teha,
+see on kõige olulisem, ma arvan,
+
+93
+00:05:23.560 --> 00:05:26.120
+aga seda peab hästi ruttu tegema,
+et sa teed katki ära, ehitad uue,
+
+94
+00:05:26.220 --> 00:05:27.900
+siis jälle katki, ehitad uue.
+
+95
+00:05:28.000 --> 00:05:30.020
+Ja noh,
+muidugi natuke peab inseneeria
+
+96
+00:05:30.120 --> 00:05:33.980
+mõistus ka taga olema,
+et nagu lõpmatult seda tsüklit tegema
+
+97
+00:05:33.980 --> 00:05:35.480
+ei jääks.
+
+98
+00:05:35.580 --> 00:05:38.780
+Idee, millega Markus
+ja tema vend Martin ärimaailmas kõige
+
+99
+00:05:38.880 --> 00:05:42.220
+rohkem tuntust on võitnud,
+oli esman Taxify,
+
+100
+00:05:42.320 --> 00:05:44.940
+millest praeguseks on saanud
+taksosid, tõukerattaid
+
+101
+00:05:45.040 --> 00:05:49.820
+ja toidukullereid ühendab firma Bolt.
+Milline oli Taxify esimene prototüüp?
+
+102
+00:05:51.240 --> 00:05:54.840
+Meie esimene versioon oli hästi
+algeline,
+
+103
+00:05:54.940 --> 00:05:57.480
+et ma ehitasin
+selle koos ühe arendajaga suvel mõne
+
+104
+00:05:57.580 --> 00:06:00.360
+kuu jooksul,
+olles ise alles üheksateistaastane.
+
+105
+00:06:00.460 --> 00:06:02.660
+Aga see oli täpselt piisav,
+et ära testida,
+
+106
+00:06:02.760 --> 00:06:06.360
+et see idee päriselt töötab
+ja inimesed tahavad seda kasutada.
+
+107
+00:06:07.040 --> 00:06:09.640
+Ja siis, kui me juba nägime,
+et meil olid mõned tuhanded kliendid,
+
+108
+00:06:09.740 --> 00:06:12.480
+siis me hakkasime korralikku toodet
+ehitama.
+
+109
+00:06:12.580 --> 00:06:17.080
+Prototüüp annaks su klientidele
+võimaluse lihtsalt aru saada,
+
+110
+00:06:17.420 --> 00:06:20.940
+millist toodet plaanid ehitada
+ning saad neilt juba varakult ilma
+
+111
+00:06:21.040 --> 00:06:24.760
+suuri arenduskulutusi tegemata küsida
+tagasisidet,
+
+112
+00:06:24.980 --> 00:06:27.980
+kuidas toodet veelgi paremaks teha.
+
+113
+00:06:28.080 --> 00:06:32.020
+Millist nõu annavad ettevõtjad meile
+prototüüpimisel?
+
+114
+00:06:33.100 --> 00:06:36.020
+Ja mis sa arvad,
+kes on need peamised ostjad sinu
+
+115
+00:06:36.120 --> 00:06:40.380
+tootele? Inimesed,
+kellele meeldivad näiteks moosi teha,
+
+116
+00:06:40.480 --> 00:06:44.260
+aga neile ei meeldi,
+et seal peab mingi koristama,
+
+117
+00:06:44.279 --> 00:06:46.679
+peab palju
+ja palju nagu raske on teha
+
+118
+00:06:46.779 --> 00:06:49.480
+ja inimesed,
+kes tahavad nagu rohkem tervislikult
+
+119
+00:06:49.580 --> 00:06:53.440
+süüa ja siis nad teavad,
+mis nende moosi sees on. Mhmh, okei,
+
+120
+00:06:53.440 --> 00:06:59.720
+et sa saad ise teha moosi oluliselt
+lihtsamalt, oluliselt vähema ütleme
+
+121
+00:06:59.720 --> 00:07:05.900
+siis mustusega ja, ja
+ka oluliselt tervislikumalt.
+
+122
+00:07:07.140 --> 00:07:09.380
+Nojah,
+nagu poemoosist on palju sellest ikka
+
+123
+00:07:09.480 --> 00:07:12.500
+võimalik teha. Kas sul on
+siis kuidas prototüüp valmis
+
+124
+00:07:12.600 --> 00:07:15.260
+nii -öelda selle kohta või kuidas,
+kui kaugele sa oled jõudnud sellega?
+
+125
+00:07:15.360 --> 00:07:20.740
+Mul on nagu selline joonised valmis
+küll, mis olema peaks,
+
+126
+00:07:20.940 --> 00:07:24.160
+aga prototüüpi pole veel ehitanud.
+Okei,
+
+127
+00:07:25.100 --> 00:07:27.100
+aga missugused need järgmised sammud
+siis saavadki olema,
+
+128
+00:07:27.200 --> 00:07:31.120
+et prototüübi ehitamine
+ja katsetamine? Jah,
+
+129
+00:07:32.560 --> 00:07:33.830
+siis.
+
+130
+00:07:33.930 --> 00:07:37.600
+Sa oled ka mõelnud,
+kust sa seda müüma hakkad?
+
+131
+00:07:37.700 --> 00:07:41.360
+Kuskil, nii internetis ma arvan,
+kuskil.
+
+132
+00:07:41.460 --> 00:07:44.200
+Aga väga hea,
+kui sul on prototüüp olemas,
+
+133
+00:07:44.300 --> 00:07:46.320
+siis ma kindlasti olen valmis
+katsetama,
+
+134
+00:07:46.420 --> 00:07:54.180
+et ma väga hea meelega näeks ja,
+ja prooviks midagi,
+
+135
+00:07:54.860 --> 00:07:58.460
+mis aitaks mul lihtsamini moosi teha.
+
+136
+00:08:03.800 --> 00:08:05.900
+Kas sa oled jõudnud juba
+ka wireframe 'i joonistada,
+
+137
+00:08:06.000 --> 00:08:08.080
+milline see välja näeks?
+
+138
+00:08:08.180 --> 00:08:12.220
+Mul on mingi kujutus on olemas, aga
+siis ma ei ole lõpuni kiitnud.
+
+139
+00:08:12.320 --> 00:08:16.180
+Esimesena soovitan ikkagi paberil
+joonistada oma põhivaateid ja
+
+140
+00:08:16.180 --> 00:08:19.960
+siis alles vaadata mingisuguseid muid
+kujundusprogramme,
+
+141
+00:08:20.280 --> 00:08:24.900
+et muidu sa keskendud asjadel,
+mis ei ole olulised a la värv, font,
+
+142
+00:08:26.580 --> 00:08:29.900
+ilu ja mingi selline asi,
+kui tegelikult praegu peaksid testima
+
+143
+00:08:30.000 --> 00:08:35.380
+need seda hoogu ja ideed nagu.
+Mida rohkem sa joonistad neid
+
+144
+00:08:35.380 --> 00:08:39.140
+erinevaid vahelehti valmis
+ja tekitad näiteks Marvelis niisuguse
+
+145
+00:08:39.140 --> 00:08:44.700
+nagu on nupule vajutusega järgmine
+leht ja töötad seda osa läbi,
+
+146
+00:08:44.760 --> 00:08:48.380
+seda enam sa leiad juba sellises
+planeerimise faasi,
+
+147
+00:08:48.480 --> 00:08:52.200
+mis kuskil võiks olla. Et siis,
+kui sa plaanid
+
+148
+00:08:52.200 --> 00:08:55.679
+ja saad plaani hästi täpselt paika,
+seda odavam on
+
+149
+00:08:55.679 --> 00:08:58.900
+ka tulevikus sinu jaoks
+arendusressurss, kui võtad meeskonda
+
+150
+00:08:59.000 --> 00:09:02.180
+ka programmeerija, kes aitab nüüd
+selle reaalses elus välja veia,
+
+151
+00:09:02.280 --> 00:09:04.860
+aga sul on endal juba läbi mõeldud,
+kus nupud kõik asuvad
+
+152
+00:09:04.960 --> 00:09:08.200
+ja kuidas see välja näeb.
+See on väga -väga hea, eriti see,
+
+153
+00:09:08.300 --> 00:09:13.059
+et sealt mõlemast vaatest juba läbi.
+Ja kui sa lähed nüüd veel edasi,
+
+154
+00:09:14.520 --> 00:09:17.560
+siis olen kindel,
+et see arendajale antud sisend on
+
+155
+00:09:17.660 --> 00:09:21.320
+nii palju täpsem
+ja neil on rõõmsam seda ka täita.
+
+156
+00:09:21.420 --> 00:09:25.580
+Karolin pöördus oma tee ise
+teaduskatsetuste komplektile
+
+157
+00:09:25.580 --> 00:09:28.680
+tagasiside saamiseks Eesti ühe
+tuntuima füüsiku,
+
+158
+00:09:28.780 --> 00:09:32.300
+teaduse populariseerija,
+noorteteadustele saate Rakett
+
+159
+00:09:32.300 --> 00:09:36.160
+kuuskümmend üheksa peakohtuniku
+ning laste toiduteaduse teemalise
+
+160
+00:09:36.160 --> 00:09:39.380
+saatesarja magusmolekul saatejuhi
+Aigar Vaigu poole.
+
+161
+00:09:39.480 --> 00:09:44.080
+Karolin on Rakett kuuskümmend üheksa
+saatega üles kasvanud ja see on üks
+
+162
+00:09:44.080 --> 00:09:48.200
+inspiratsiooniallikatest,
+miks ta nüüd ise teaduskatsetusi teeb
+
+163
+00:09:48.200 --> 00:09:51.820
+ning neid läbi viidud katsetusi ikka
+teistele lastele kättesaadavaks teha
+
+164
+00:09:51.920 --> 00:09:54.360
+soovib.
+Kui suure koguse sa korraga valmis
+
+165
+00:09:54.460 --> 00:10:00.300
+segad? No umbes mingi peotäie vist.
+
+166
+00:10:01.300 --> 00:10:03.060
+Ja iga kord,
+kui sa neid katsetusi teed,
+
+167
+00:10:03.160 --> 00:10:07.260
+kas oma kogused mõõdad
+ka täpselt ära? No mitte iga kord,
+
+168
+00:10:07.520 --> 00:10:12.240
+aga vahel ikka möödan,
+kui mul on vaja teada täpselt kogust.
+
+169
+00:10:12.980 --> 00:10:16.760
+Vot siin ongi üks soovitus sulle,
+et kui sa teed sellist arendust,
+
+170
+00:10:16.820 --> 00:10:19.900
+et kuidas erinevaid ained kokku segad
+ja mis lõpuks see tulemus on,
+
+171
+00:10:20.000 --> 00:10:22.980
+iga kord, kui sa katsetad seda uuesti
+ja uuesti -uuesti,
+
+172
+00:10:23.080 --> 00:10:26.900
+siis tuleks need koostisosad kirja
+panna ja see järjekord,
+
+173
+00:10:27.040 --> 00:10:30.360
+mis järjekorras neid kokku segad
+või kuidas neid kokku segad. Et
+
+174
+00:10:30.460 --> 00:10:34.240
+siis sa saad alles olla kindel,
+et sa tead, mida sa täpselt teed. Et
+
+175
+00:10:34.240 --> 00:10:38.400
+ja siis tead järgmine kord, et, et
+mida muuta, tekivad sealt need ideed
+
+176
+00:10:38.400 --> 00:10:41.020
+ja siis tekib ka see arusaamine,
+
+177
+00:10:41.120 --> 00:10:46.160
+et mis muutus nendes koostisosades
+tekitas lõpptulemuses muutust.
+
+178
+00:10:48.080 --> 00:10:52.820
+Et niimoodi üks muutus korraga,
+kõik asjad kirja, saad sa aru,
+
+179
+00:10:53.059 --> 00:10:55.909
+kuhu poole sul see süsteem liigub.
+
+180
+00:11:02.250 --> 00:11:03.970
+Nonii,
+
+181
+00:11:04.070 --> 00:11:07.650
+ma annan teile tänaseks sellise
+laheda ülesande Arturiga,
+
+182
+00:11:08.010 --> 00:11:12.230
+et me testime Tiktoki
+ja nagu ma enne teile rääkisin,
+
+183
+00:11:12.410 --> 00:11:17.610
+siis testimise eesmärk ongi vaadata,
+kas äpp vastab kasutajate ootustele
+
+184
+00:11:17.610 --> 00:11:23.450
+ja nii -öelda nõuetele. Teeme
+siis nii, et tehke Tiktoki kasutaja
+
+185
+00:11:23.450 --> 00:11:27.890
+ja siis ja siis tehke oma video
+ja vaadake, kas te leiate
+
+186
+00:11:27.890 --> 00:11:32.210
+selle käigus midagi,
+mis teid ennast häirib või mida teie
+
+187
+00:11:32.210 --> 00:11:36.110
+selle äpis, selles äpis,
+selle protsessi käigus muudaksite.
+
+188
+00:11:36.790 --> 00:11:40.410
+Sobib. Nii et tehke ära. Jess! Jah,
+jah.
+
+189
+00:12:08.700 --> 00:12:11.880
+Saite oma väljakutse läbitud,
+
+190
+00:12:12.720 --> 00:12:15.100
+me tegime
+siis kasutajakogemuse testi on ju,
+
+191
+00:12:15.200 --> 00:12:17.720
+ehk siis te logisite sisse
+või kasutaja,
+
+192
+00:12:17.820 --> 00:12:21.120
+te registreerisite oma kasutaja
+ja ma andsin teile ülesandeks
+
+193
+00:12:21.220 --> 00:12:26.040
+siis teha ka üks video, postitada see
+ja leida selle käigus,
+
+194
+00:12:26.200 --> 00:12:30.700
+kas teid midagi ennast häirib kogu
+selle protsessi käigus. Ja ma ei tea,
+
+195
+00:12:30.920 --> 00:12:34.559
+kas äkki te räägiksite mulle natuke
+sellest, et mis te
+
+196
+00:12:34.559 --> 00:12:38.140
+selle äpi kasutamise käigus
+siis leidsite või
+
+197
+00:12:38.140 --> 00:12:40.740
+mis teid ennast nagu häiris
+või üldse häiris
+
+198
+00:12:40.840 --> 00:12:45.800
+või äkki häirib midagi?
+Ma tahtsin pilti teha, alustada seda
+
+199
+00:12:45.800 --> 00:12:48.700
+ja siin juhtus see.
+
+200
+00:12:48.800 --> 00:12:54.140
+Vau, väga lahe ju,
+see on kindlasti mingi viga ja vaata,
+
+201
+00:12:54.140 --> 00:12:57.560
+mida testijad teevad, ongi see,
+et kui sa leiad mingi vea,
+
+202
+00:12:57.660 --> 00:13:00.920
+siis sa püüad selle vea taas tekitada
+ja siis me peame selle vea
+
+203
+00:13:01.020 --> 00:13:03.500
+nii -öelda raporteerima
+siis äppide arendajatele
+
+204
+00:13:03.600 --> 00:13:05.720
+või nendele inimestele,
+kes programmeerivad seda äppi.
+
+205
+00:13:05.820 --> 00:13:09.540
+Nii et, et see on väga hea, ma arvan,
+et me tänases episoodis kindlasti ei
+
+206
+00:13:09.640 --> 00:13:12.400
+hakka seda nüüd uurima täpselt,
+et miks see probleem tekkis,
+
+207
+00:13:12.500 --> 00:13:15.340
+aga kui meie oleme testijad,
+kui te saate näiteks ühel päeval
+
+208
+00:13:15.440 --> 00:13:19.260
+testijaks, siis teie töö ongi seda
+nii -öelda välja nuputada, et
+
+209
+00:13:19.260 --> 00:13:21.540
+mis algprobleem on,
+millest see tekkis.
+
+210
+00:13:21.640 --> 00:13:27.179
+Aga super jumal äge ju, väga lahe,
+väga tubli, lahe, kuidas,
+
+211
+00:13:27.420 --> 00:13:32.760
+kuidas teil? No siin ühes kohas,
+no kui sa paned seda,
+
+212
+00:13:32.800 --> 00:13:38.040
+kui pikalt sa tahad seda laulu panna,
+siis seal on üks joon,
+
+213
+00:13:38.280 --> 00:13:42.660
+siis ma võtsin näpu sealt pealt ära,
+siis liikus kuskile ettepoole
+
+214
+00:13:42.660 --> 00:13:48.540
+või tahapoole, ei see oli väga.
+See ongi, et vaata,
+
+215
+00:13:48.679 --> 00:13:51.400
+kui me kasutame mobiiliäppe,
+siis vaata mobiiliäpid töötavad
+
+216
+00:13:51.500 --> 00:13:55.620
+ka erinevatel nendel seadmetel,
+erinevatel seadmetel on
+
+217
+00:13:55.620 --> 00:13:58.000
+ka erinevad ekraani suurused,
+ma ei tea mälu suurus,
+
+218
+00:13:58.100 --> 00:14:01.780
+et see kõik võib vaadata meie äppide
+seda käitumist mõjutada.
+
+219
+00:14:01.780 --> 00:14:04.140
+Ja see ongi vaata testi
+ja töö puhul hästi oluline, on ju,
+
+220
+00:14:04.240 --> 00:14:07.420
+et me suudaks tuvastada,
+et näiteks kui sinul tekkis see viga,
+
+221
+00:14:07.520 --> 00:14:09.660
+et siis
+ka teie kahekesti oma nagu nendel
+
+222
+00:14:09.760 --> 00:14:12.540
+seadmetel püüaks seda viga taas
+tekitada, et siis me saame aru,
+
+223
+00:14:12.640 --> 00:14:15.800
+kas see viga on ainult ühe
+seadmepõhine või on see mitmete
+
+224
+00:14:15.900 --> 00:14:17.600
+nii -öelda
+või see mõjutab nagu hästi palju
+
+225
+00:14:17.700 --> 00:14:20.580
+erinevaid kasutajaid, on ju.
+Et see on väga lahe, et sa
+
+226
+00:14:20.680 --> 00:14:23.280
+selle leidsid.
+
+227
+00:14:23.380 --> 00:14:26.840
+Ei häirinud midagi ja vigasid
+ka pigem ei leidnud,
+
+228
+00:14:27.820 --> 00:14:30.260
+ei märganud midagi,
+et kõik oli hästi sujuv ja hea,
+
+229
+00:14:30.360 --> 00:14:34.220
+on ju. Väga lahe, see on,
+te olete juba mingil,
+
+230
+00:14:34.380 --> 00:14:39.720
+mingis mõttes testijad, on ju,
+et kui me mõtleme vaata TikToki
+
+231
+00:14:39.720 --> 00:14:43.400
+kasutajaskonna peale, siis ma ei tea,
+mis statistiliselt,
+
+232
+00:14:43.400 --> 00:14:46.260
+mis need numbrid on,
+aga vist on seal hästi palju lapsi,
+
+233
+00:14:46.360 --> 00:14:49.240
+on ju, kasutab,
+et TikTokil on oluline tegelikult
+
+234
+00:14:49.340 --> 00:14:51.800
+teie vanuste laste
+nii -öelda tagasisidet kindlasti
+
+235
+00:14:51.900 --> 00:14:54.620
+arvesse võtta,
+sest et kui nad seda ei tee,
+
+236
+00:14:54.720 --> 00:14:57.560
+siis nad võivadki vaadata oma
+kasutajaid ehk siis teed
+
+237
+00:14:57.660 --> 00:15:02.400
+nii -öelda kaotada oma keskkonnast.
+Nii et, et ja aitäh, et te tegite
+
+238
+00:15:02.400 --> 00:15:06.120
+selle väljakutse nii tublid,
+et kindlasti nagu kui meil järgmine
+
+239
+00:15:06.120 --> 00:15:08.580
+kord pikemalt aega on,
+siis me võime rohkem uurida,
+
+240
+00:15:08.680 --> 00:15:12.540
+et miks need vead tekkisid ja,
+ja püüda see algprobleem siis leida,
+
+241
+00:15:12.680 --> 00:15:15.380
+nii et jah, aitäh, et julge.
+
+242
+00:15:19.700 --> 00:15:23.220
+Vana hea talupoja tarkus ütleb,
+et üheksa korda mõõda
+
+243
+00:15:23.220 --> 00:15:25.400
+ja üks kord lõika.
+
+244
+00:15:25.500 --> 00:15:28.300
+Prototüüpimine ongi see
+nii -öelda mõõtmisosa,
+
+245
+00:15:28.400 --> 00:15:30.120
+mis aitab lahendust täpsemaks
+timmida.
+
+246
+00:15:30.220 --> 00:15:35.400
+Kui lahendus hästi läbimõeldud
+ja testitud, on hiljem vähem vigu,
+
+247
+00:15:35.460 --> 00:15:37.640
+mida vaja parandada.
+
+248
+00:15:37.740 --> 00:15:40.880
+Nüüd kui juht nüüd käes,
+siis me hakkame oma prototüüpe
+
+249
+00:15:40.980 --> 00:15:44.020
+ehitama
+ning järgmises osas uurime juba,
+
+250
+00:15:44.180 --> 00:15:47.255
+kuidas prototüübist edasi tootmisse
+jõuda.
+
+251
+00:16:06.750 --> 00:16:10.810
+Saates osalenud Vista lapsed,
+Orkan Siimar, Korraline Kägi,
+
+252
+00:16:11.350 --> 00:16:13.925
+Marta Juhanna Tammiste.
+
+253
+00:16:40.050 --> 00:16:45.090
+Vista Startup saatesarja toetati
+Startup Estonia programmi raames
+
+254
+00:16:45.090 --> 00:16:48.030
+Euroopa Regionaal Arengufondi
+vahenditest.

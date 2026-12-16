@@ -1,0 +1,1612 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:03.000
+Järgnevale saatele
+kuvatakse automaatsubtiitrid.
+
+2
+00:00:03.100 --> 00:00:06.525
+Teksti automaatsel tuvastamisel
+võib esineda ebatäpsusi.
+
+3
+00:00:12.240 --> 00:00:16.480
+Kokku said kolm ettevõtlikku last,
+kel on oma äritee.
+
+4
+00:00:16.920 --> 00:00:20.020
+Eelmistes osades saime teada,
+mis on startup,
+
+5
+00:00:20.120 --> 00:00:23.760
+kuidas leida oma äritee ning
+keda oma meeskonda kaasata.
+
+6
+00:00:23.860 --> 00:00:26.600
+Seekord vaatame,
+kuidas oma ärimasinate abil kiiremaks
+
+7
+00:00:26.700 --> 00:00:29.540
+ja targemaks teha.
+Tehisintellektist räägitakse üsna
+
+8
+00:00:29.640 --> 00:00:33.140
+palju, aga jääb
+nii mõndagi arusaamatuks.
+
+9
+00:00:33.240 --> 00:00:37.680
+Kas kõik robotid on tehisintellektid?
+Millised on tehisintellektid täna
+
+10
+00:00:37.680 --> 00:00:42.600
+ning milline saab olema nende
+tulevik?
+
+11
+00:00:42.700 --> 00:00:48.500
+Tehisintellekt on nagu nimigi ütleb,
+on võime analüüsida mingit
+
+12
+00:00:48.500 --> 00:00:53.300
+informatsiooni arvuti poolt
+ja arvutis elab
+
+13
+00:00:53.300 --> 00:00:56.420
+siis algoritm on ette määratud
+programm,
+
+14
+00:00:56.520 --> 00:00:59.800
+mis on treenitud käituma teatud
+viisil ja
+
+15
+00:00:59.800 --> 00:01:03.780
+siis uue informatsiooni olemasolul
+tegema otsuseid ja
+
+16
+00:01:03.780 --> 00:01:06.500
+selle uue informatsiooniga talletama
+oma süsteemi,
+
+17
+00:01:06.600 --> 00:01:07.980
+et järgmine kord teha paremaid
+otsuseid.
+
+18
+00:01:08.080 --> 00:01:10.700
+Kui me mõtleme tehisintellekti,
+siis mina näen,
+
+19
+00:01:10.800 --> 00:01:13.200
+et päris tehisintellekti veel ei
+olegi olemas.
+
+20
+00:01:13.300 --> 00:01:18.180
+Tehisintellekt kui tehniline
+intellekt, kes suudab ise mõelda
+
+21
+00:01:18.180 --> 00:01:21.600
+ja edasi arendada mõtteid sarnaselt
+nagu meie.
+
+22
+00:01:21.700 --> 00:01:23.880
+Küll aga mis,
+mida meie oma töös kasutame,
+
+23
+00:01:23.980 --> 00:01:31.459
+on hästi suur algoritmide koostöö,
+kus me anname ikkagi algoritmidele
+
+24
+00:01:31.459 --> 00:01:34.700
+vajalikud andmed ette
+ja meil on üks mudel,
+
+25
+00:01:34.880 --> 00:01:39.220
+mille alusel me näeme,
+kas tuleb oodatusvastus või mitte.
+
+26
+00:01:39.780 --> 00:01:41.840
+Tehisintellekt kui midagi sellist,
+ma arvan,
+
+27
+00:01:41.940 --> 00:01:45.180
+et meil läheb maailmas väga kaua
+aega, kuni me sinna jõuame.
+
+28
+00:01:45.280 --> 00:01:50.820
+Aga küll see on algoritmiline töö,
+mis juba tegelikult aitab väga
+
+29
+00:01:50.820 --> 00:01:53.700
+paljusi asju automatiseerida.
+
+30
+00:01:53.800 --> 00:01:56.260
+Mida inimesed oskavad,
+seda on võimalik väga lihtsalt
+
+31
+00:01:56.360 --> 00:02:00.380
+automatiseerida juba
+ka kasutades algorütme.
+
+32
+00:02:01.980 --> 00:02:04.440
+Tehisintellekt on selline sõna muide
+tegelikult need,
+
+33
+00:02:04.540 --> 00:02:06.880
+kes töötavad tehisintellektiga üldse
+kasuta,
+
+34
+00:02:06.980 --> 00:02:10.100
+kasutatakse niisugust väljendit nagu
+masinõpe.
+
+35
+00:02:10.200 --> 00:02:12.100
+Sest et tehisintellekt,
+nii nagu me filmidest
+
+36
+00:02:12.200 --> 00:02:14.140
+või kuskilt näeme sihukest asja
+tegelikult ei, ei noh,
+
+37
+00:02:14.240 --> 00:02:17.220
+ei eksisteeri veel,
+et sa ikkagi pead õpetama seda
+
+38
+00:02:17.320 --> 00:02:20.260
+algoritmi,
+et ta oskaks mingeid asju teha.
+
+39
+00:02:20.360 --> 00:02:24.120
+Minu jaoks tehisintellekt on selline
+tükk programmi,
+
+40
+00:02:24.520 --> 00:02:28.840
+mis suudab teha asju ilma,
+et sa talle nagu täpselt ütleksid,
+
+41
+00:02:28.840 --> 00:02:31.680
+mis see tulemus on,
+kuhuni ta jõudma peab.
+
+42
+00:02:31.780 --> 00:02:34.319
+Näiteks meie seavisori tehisintellekt
+on selline,
+
+43
+00:02:34.419 --> 00:02:37.140
+et me näitame talle näiteks mingit
+ristmiku, kus on autod ja jalakäijad
+
+44
+00:02:37.240 --> 00:02:41.040
+ja asjad ja jätame teda jälgima ja
+siis ta õpib ise ära,
+
+45
+00:02:41.660 --> 00:02:44.480
+kas mingi raja peal on ainult
+bussidel lubatud sõita,
+
+46
+00:02:44.580 --> 00:02:46.960
+kas mingi raja peal on ainult
+trammidel lubatud sõita,
+
+47
+00:02:47.060 --> 00:02:49.039
+kas kuskil see paind vasakule
+või paremale pöörata,
+
+48
+00:02:49.139 --> 00:02:51.560
+et see ongi tehisintellekt,
+et me ise ei ütle talle,
+
+49
+00:02:51.660 --> 00:02:55.520
+vaid ta saab sellest nagu keskkonnast
+ilma õppimata aru,
+
+50
+00:02:55.660 --> 00:02:58.810
+noh et põhimõtteliselt see on
+tehisintellekt.
+
+51
+00:03:09.430 --> 00:03:15.889
+Masinõpe toimib niimoodi,
+et on vaja koguda väga palju andmeid
+
+52
+00:03:15.889 --> 00:03:19.610
+ja
+siis ühe masinõppe tarkvarasüsteemile
+
+53
+00:03:19.610 --> 00:03:23.690
+öelda, et siin on need andmed
+ja ürita ise õppida,
+
+54
+00:03:24.010 --> 00:03:26.730
+et nendest andmetest.
+
+55
+00:03:26.830 --> 00:03:29.970
+Andmete põhjal teha seda, mida vaja,
+selle jaoks tuleb koguda andmeid
+
+56
+00:03:30.070 --> 00:03:32.370
+ja öelda,
+et nüüd sellel juhul pead tegema nii,
+
+57
+00:03:32.470 --> 00:03:35.310
+sellel juhul pead tegema naa,
+sellel juhul pead tegema niimoodi.
+
+58
+00:03:35.410 --> 00:03:38.610
+See on umbes nagu kontrolltöö,
+umbes nagu niimoodi, et, et,
+
+59
+00:03:38.710 --> 00:03:43.690
+et koolis õpetaja annab lastele
+kontrolltöö, et selline on ülesanne
+
+60
+00:03:43.690 --> 00:03:47.290
+ja öelge, milline vastus
+ja neid ülesandeid on palju. Ja siis,
+
+61
+00:03:47.430 --> 00:03:51.010
+kui, kui laps need lahendab ära,
+siis õpetaja vaatab ja ütleb,
+
+62
+00:03:51.190 --> 00:03:53.670
+et ahah, see vastus oli õige,
+see vastus oli vale.
+
+63
+00:03:53.770 --> 00:03:55.990
+Umbes samamoodi teeme,
+teeme meie oma tarkvarasüsteemidega
+
+64
+00:03:56.090 --> 00:04:00.830
+raamatus, ütleme,
+anname neid ülesandeid ja robot
+
+65
+00:04:00.830 --> 00:04:02.610
+nii -öelda lahendab neid ülesandeid,
+ütleb, see on nüüd õige
+
+66
+00:04:02.710 --> 00:04:04.310
+või see on nüüd vastus,
+see on nüüd vastus, see on vastus.
+
+67
+00:04:04.410 --> 00:04:06.470
+Mõnikord teeb õigesti,
+mõnikord valesti, siis me ütleme,
+
+68
+00:04:06.570 --> 00:04:09.510
+et ahah, siin oli valesti
+ja masinõppesüsteem on niimoodi,
+
+69
+00:04:09.610 --> 00:04:11.990
+et ta talle,
+kui hästi palju neid küsimusi
+
+70
+00:04:12.090 --> 00:04:15.610
+ja vastuseid öelda,
+siis ta õpib ise ära see, et ahaa,
+
+71
+00:04:15.750 --> 00:04:18.170
+selles kohas ma pidin tegema nihukese
+otsuse,
+
+72
+00:04:18.270 --> 00:04:23.089
+selles kohas tegema nihukese otsuse,
+ta, ta ise mõtleb, et kuidas ma nüüd,
+
+73
+00:04:23.150 --> 00:04:24.850
+kuidas,
+kuidas sellest küsimusest saada see
+
+74
+00:04:24.950 --> 00:04:26.570
+õige vastus.
+
+75
+00:04:26.670 --> 00:04:29.489
+Aga selle jaoks, et, et see,
+et see niimoodi oleks,
+
+76
+00:04:29.589 --> 00:04:33.410
+selle jaoks on vaja neid küsimusi
+-vastuseid hästi palju.
+
+77
+00:04:33.510 --> 00:04:38.410
+Masinõppesüsteem ei õpi nii kiiresti,
+nagu inimene õpib.
+
+78
+00:04:39.770 --> 00:04:44.589
+Seega inimene saab masinale õpetada,
+millised andmed on õiged
+
+79
+00:04:44.589 --> 00:04:48.330
+ja millised mitte
+ning piisava hulga õpetuse korral
+
+80
+00:04:48.330 --> 00:04:51.790
+oskab masinõppesüsteem juba ise
+otsuseid teha.
+
+81
+00:04:52.529 --> 00:04:58.470
+Milleks aga masinal
+ja inimestel andmeid üldse vaja on?
+
+82
+00:04:58.570 --> 00:05:02.330
+Noh, miks me räägime andmetest,
+on üsna selge, on see, et,
+
+83
+00:05:02.330 --> 00:05:05.270
+et sa ei taha eksida.
+
+84
+00:05:05.370 --> 00:05:08.230
+Et eksimine on inimlik
+ja seal peakski tegema eksperimente,
+
+85
+00:05:08.330 --> 00:05:10.890
+aga lõppude lõpuks sinu eesmärk on
+jõuda õige vastuseni ja
+
+86
+00:05:10.990 --> 00:05:13.710
+siis küsimus ongi,
+kuidas jõuda nende õigete vastusteni.
+
+87
+00:05:13.810 --> 00:05:19.810
+Ja andmeteadus aitab sul teha ühes
+ajaühikus rohkem eksperimente,
+
+88
+00:05:20.250 --> 00:05:22.750
+et kui sul on vaja õige vastuseni
+jõudmiseks teha mingi kümme tuhat
+
+89
+00:05:22.850 --> 00:05:25.530
+eksperimenti,
+siis andmeteadusega on seda võimalik
+
+90
+00:05:25.630 --> 00:05:28.130
+teha kordades
+ja kordades kiiremini kui näiteks
+
+91
+00:05:28.230 --> 00:05:30.770
+manuaalselt tehes.
+
+92
+00:05:30.870 --> 00:05:33.070
+Et,
+et see on nagu üks osa andmeteadusest
+
+93
+00:05:33.170 --> 00:05:37.690
+ja, ja teine asi on see, et,
+et tihti andmeteadus on võimalik
+
+94
+00:05:37.690 --> 00:05:42.170
+kokku siduda nii erikojalisi andmeid,
+mida muidu ei oleks võimalik teha,
+
+95
+00:05:42.170 --> 00:05:49.010
+ehk avastada seoseid, mida,
+mida pealtnäha ei ole olemaski.
+
+96
+00:05:49.370 --> 00:05:52.510
+Tegelikult täna on
+nii palju huvitavaid andmeid meie
+
+97
+00:05:52.610 --> 00:05:54.989
+ümber
+või huvitavaid probleeme meie ümber,
+
+98
+00:05:55.089 --> 00:05:57.550
+millele saame läbi andmete vastuseid
+otsida,
+
+99
+00:05:57.650 --> 00:06:01.850
+et proovige mõelda mitte niipidi,
+et kuidas ma saan andmeteadlaseks,
+
+100
+00:06:01.890 --> 00:06:04.030
+vaid pigem niipidi, et
+mis on need probleemid,
+
+101
+00:06:04.130 --> 00:06:05.989
+huvitavad asjad,
+mida praegu lahendati?
+
+102
+00:06:06.089 --> 00:06:10.529
+Kui ma mängin mingeid arvutimänge
+sõpradega võrgus, tahan võita seal,
+
+103
+00:06:10.529 --> 00:06:16.890
+on need mindbox 'id muud asjad,
+et siis, siis te mängite
+
+104
+00:06:16.890 --> 00:06:18.790
+ja naudite seda,
+kui te hakkate mõtlema, et
+
+105
+00:06:18.890 --> 00:06:21.730
+millest minu võit sõltub ja
+millest minu elu sõltub ja
+
+106
+00:06:21.830 --> 00:06:25.470
+siis te näete, et okei, ma noh,
+kui palju ma mingisuguseid asju kogun
+
+107
+00:06:25.570 --> 00:06:27.390
+ja mingisugused andmed tekivad
+selle ümber,
+
+108
+00:06:27.490 --> 00:06:29.429
+et kuidas saaksite neid andmeid kirja
+panna
+
+109
+00:06:29.529 --> 00:06:31.650
+või tegelikult saate vaadata ka.
+Ma arvan,
+
+110
+00:06:31.750 --> 00:06:33.450
+et sa vaatasid mängude kuskilt
+logidest,
+
+111
+00:06:33.550 --> 00:06:36.070
+et kui palju ma mingisuguseid punkte
+olen kogunud, mis kell,
+
+112
+00:06:36.170 --> 00:06:40.330
+mis kella kõige teine kogus mingeid
+punkte, keskmist tööriista korjas,
+
+113
+00:06:40.670 --> 00:06:43.650
+et kas need kogume need andmed panete
+kuskil tabelisse kirja
+
+114
+00:06:43.750 --> 00:06:45.970
+ja hakkate küsima, et okei,
+mismoodi ma saaksin seda
+
+115
+00:06:46.070 --> 00:06:49.630
+või teistesse paremaks teha,
+kuidas mul mängurõõm kasvaks.
+
+116
+00:06:50.589 --> 00:06:54.810
+Ja siis, kui suudate küsimusi küsida
+ja suudate andmeid koguda,
+
+117
+00:06:54.930 --> 00:06:56.230
+siis tegelikult näete seda,
+et te suudate
+
+118
+00:06:56.330 --> 00:06:59.050
+ka nende küsimustele vastuseid
+otsida.
+
+119
+00:06:59.150 --> 00:07:04.150
+Et see on selline vahuga moment,
+et kui tegelikult saad aru,
+
+120
+00:07:04.170 --> 00:07:07.610
+et lihtsalt mängima tahan nagu
+paremaks saada, ägedamaks, et ma saan
+
+121
+00:07:07.710 --> 00:07:10.030
+ka andmeid kasutada selleks,
+et saada paremaks.
+
+122
+00:07:10.130 --> 00:07:13.690
+Kui suhkur tuleks ainult ühe
+kuupmeetristes klotsides,
+
+123
+00:07:14.190 --> 00:07:16.410
+siis oleks meil kohutavalt raske seda
+kodus tarbida,
+
+124
+00:07:16.510 --> 00:07:20.730
+aga kui see tuleb jahvatatud nagu
+purustatud kujul,
+
+125
+00:07:20.750 --> 00:07:22.930
+nüüd me saame lusikaga tarbida,
+see on lihtsam.
+
+126
+00:07:23.030 --> 00:07:27.010
+Natuke sarnane asi on andmetega,
+et esialgu olid hästi suured klotsid,
+
+127
+00:07:27.110 --> 00:07:29.610
+mida keegi sai teadnud,
+mis seal klotsi sees on isegi võib
+
+128
+00:07:29.710 --> 00:07:34.130
+-olla südamikus on hoopis halvaks
+läinud suhkur. Ja siis me tahtsime,
+
+129
+00:07:35.410 --> 00:07:38.330
+et see suur klots oleks võimalikult
+väikesteks tükkideks tehtud
+
+130
+00:07:38.430 --> 00:07:42.190
+ja et see oleks ligipääsetav
+nii inimestele, näiteks lusikatega
+
+131
+00:07:42.190 --> 00:07:45.010
+või siis masinatele,
+kes oleksid võimelised iga iga
+
+132
+00:07:45.110 --> 00:07:49.950
+väikese suhkruteha läbi kammima ja
+siis leidma selle, mis mul on olemas.
+
+133
+00:07:51.670 --> 00:07:55.310
+Andmed aitavad meil paremini mõista
+asjadevahelisi seoseid
+
+134
+00:07:55.310 --> 00:07:59.850
+ja näha suurt pilti. Uurime pisut,
+milliseid tehnoloogiaid ettevõtete
+
+135
+00:07:59.850 --> 00:08:06.930
+andmete analüüsimisel kasutavad.
+Meile kasutamegi oma, oma töös
+
+136
+00:08:06.930 --> 00:08:12.570
+siis väga palju masinnägemist
+ja pildituvastust ja,
+
+137
+00:08:13.210 --> 00:08:17.770
+ja tegelikult kõik need,
+kõik see tuvastusprotsess käib siis
+
+138
+00:08:17.770 --> 00:08:21.030
+selle baasilt,
+et meil on hästi palju pilte,
+
+139
+00:08:21.250 --> 00:08:24.270
+mida me oleme töös kasutanud
+ja algoritmid õpivad
+
+140
+00:08:24.370 --> 00:08:28.750
+siis seda puitu võimalikult täpselt
+tuvastama, et seal on olnud
+
+141
+00:08:28.750 --> 00:08:33.910
+nii -öelda masinõppeprotsess pidev,
+mis siis õpetab seda algoritmi väga
+
+142
+00:08:33.910 --> 00:08:38.429
+täpselt aru saama, et
+kus sul see üks, ühe palgi
+
+143
+00:08:38.429 --> 00:08:41.630
+nii -öelda koor algab,
+kus see teine palk lõppeb.
+
+144
+00:08:41.730 --> 00:08:44.650
+Et seal on jah hunnik tööd
+nii -öelda taga, me teeme
+
+145
+00:08:44.750 --> 00:08:47.890
+siis sellise lahenduse, et noh,
+nagu öeldaksegi ju,
+
+146
+00:08:47.990 --> 00:08:50.250
+et üks pilt ütleb rohkem kui tuhat
+sõna,
+
+147
+00:08:50.350 --> 00:08:53.690
+et sul on kõik need andmed seotud ka
+selle konkreetse pildiga ja need on
+
+148
+00:08:53.790 --> 00:08:56.150
+nii -öelda kaugelt kättesaadavad.
+
+149
+00:08:56.250 --> 00:09:01.190
+Millist tehnoloogiat Veriff kasutab?
+Veriff kasutab hästi palju erinevaid
+
+150
+00:09:01.190 --> 00:09:05.310
+tehnoloogiaid. Üks osa,
+kui Veriffist rääkida, on see,
+
+151
+00:09:05.410 --> 00:09:10.570
+et meie vaatame, et kas see inimene
+ja nägu vastab tema riiklikult
+
+152
+00:09:10.570 --> 00:09:12.850
+väljastatud dokumendiga.
+
+153
+00:09:12.950 --> 00:09:14.950
+Ja selleks,
+et me saaksime teha nagu seda
+
+154
+00:09:15.050 --> 00:09:17.670
+näovõrdlust,
+kasutame tehnoloogilisi algoritme,
+
+155
+00:09:17.770 --> 00:09:22.190
+mis vaatavad, et kas,
+kas Marten on Marten ja Marten Marda.
+
+156
+00:09:22.190 --> 00:09:25.130
+Teine osa on see,
+
+157
+00:09:25.230 --> 00:09:28.950
+et siis me loeme automaatselt välja
+dokumentidel olevad andmed
+
+158
+00:09:28.950 --> 00:09:33.690
+ja võrdleme seda meie enda
+ja riiklike andmebaasidega,
+
+159
+00:09:33.770 --> 00:09:39.290
+et kas Kaarel on päriselt see
+nii vana, kui ta väidab end olevat
+
+160
+00:09:39.290 --> 00:09:44.790
+või ta on kasutanud ebaausaid
+võtteid. Et selleks,
+
+161
+00:09:44.850 --> 00:09:52.250
+et head andmekaevet teha,
+sul on vaja kolme oskust võib -olla,
+
+162
+00:09:52.530 --> 00:09:55.150
+et üks ongi seesama see väga tugev
+matemaatika,
+
+163
+00:09:55.250 --> 00:09:59.030
+et sa oskad hästi arvutada,
+sa oskad mingite mõtteid kontrollida.
+
+164
+00:09:59.130 --> 00:10:03.290
+Teiseks sul on vaja programmeerimist
+natuke osata.
+
+165
+00:10:03.390 --> 00:10:06.610
+Ja kolmandaks, et sul on vaja
+ka mingisugust ligipääsu päris
+
+166
+00:10:06.710 --> 00:10:09.650
+andmetele
+ja kui sul nagu need kolm eeldust
+
+167
+00:10:09.750 --> 00:10:15.309
+olemas, oskuste ligipääs, eks ole, et
+siis seal mingisuguseid päris elu,
+
+168
+00:10:15.309 --> 00:10:19.110
+elulisi probleeme lahendada.
+Töö juures näiteks ongi noh,
+
+169
+00:10:19.110 --> 00:10:23.990
+minu tööjõus pangad küsivad,
+tahavad küsida iga kliendi kohta
+
+170
+00:10:23.990 --> 00:10:27.270
+andmete käest, et kas ta on pätt
+või ei ole või kas ta hoopis ei ole,
+
+171
+00:10:27.370 --> 00:10:29.630
+enamus inimesi kindlasti ei ole
+pettid.
+
+172
+00:10:29.730 --> 00:10:35.250
+Aga kui pank ei oska seda korralikult
+kaevata enda andmetest välja
+
+173
+00:10:35.250 --> 00:10:37.630
+ja arvab, et äkki ma olen petti,
+siis ta,
+
+174
+00:10:37.730 --> 00:10:41.410
+ta ei lase mul pangaülekandeid teha
+oma lastele taskuraha kanda, eks ole.
+
+175
+00:10:41.510 --> 00:10:44.610
+Et siis, siis on igavene jama,
+ma olen panga peal kohene
+
+176
+00:10:44.710 --> 00:10:47.650
+ja see näitab seda,
+et nad ei oska oma andmekaevet hästi
+
+177
+00:10:47.750 --> 00:10:49.650
+teha, eks ole.
+
+178
+00:10:49.750 --> 00:10:52.929
+Kui meie võrdleme seda näiteks
+inimtegevusega,
+
+179
+00:10:52.929 --> 00:10:58.250
+siis me oleme nagu sellised kõndivad
+andmete töötlejad, eks ole, et,
+
+180
+00:10:58.250 --> 00:11:01.050
+et meil on nägemismeel,
+meil on kuulmismeel,
+
+181
+00:11:01.150 --> 00:11:05.350
+meil on haistmismeel,
+et me kasutame neid erinevaid meeli
+
+182
+00:11:05.350 --> 00:11:09.630
+selleks, et panna kokku täitpilti
+ja natuke sama nagu andmekaevega
+
+183
+00:11:09.630 --> 00:11:13.970
+või andmeteadusega tervikuna.
+Et kui sa kasutad ainult ühte tüüpi
+
+184
+00:11:13.970 --> 00:11:16.030
+andmeid,
+siis sul jääb ikka väga palju asju
+
+185
+00:11:16.130 --> 00:11:18.470
+nägemata, et olenemata,
+kas me tegeleme kliimaga,
+
+186
+00:11:18.570 --> 00:11:22.690
+kui sa tegeled näiteks noortele
+suunatud teaduskomplektide
+
+187
+00:11:22.690 --> 00:11:26.790
+tegemisega, kui sa tegeled, eks ole,
+noortele suunatud,
+
+188
+00:11:26.790 --> 00:11:31.030
+ütleme käsitöökomplektide
+valmistamise kogukonna loomisega,
+
+189
+00:11:31.110 --> 00:11:35.610
+et kõikides nendes valdkondades on
+omad probleemid.
+
+190
+00:11:35.710 --> 00:11:38.010
+Nad võivad olla väiksed olmelised
+probleemid,
+
+191
+00:11:38.110 --> 00:11:40.870
+nad võivad olla suured probleemid,
+et kõikide nende probleemide
+
+192
+00:11:40.970 --> 00:11:45.370
+lahendamiseks on võimalik kasutada
+andmeid jah,
+
+193
+00:11:45.490 --> 00:11:48.350
+osaliselt osadel probleemidel on väga
+vähe andmeid vaja
+
+194
+00:11:48.450 --> 00:11:51.329
+ja osadel probleemidel väga palju
+andmeid vaja. Nii et,
+
+195
+00:11:51.429 --> 00:11:56.710
+et selles mõttes,
+et andmepõhine lähenemine on lihtsalt
+
+196
+00:11:56.710 --> 00:12:00.929
+objektiivne ja ratsionaalne,
+mis ei tähenda loomulikult seda,
+
+197
+00:12:01.050 --> 00:12:02.950
+et see peaks kasutama oma
+intuitsiooni
+
+198
+00:12:03.050 --> 00:12:07.870
+ega loomingulisest me ei ole robotid
+ja andmed on lihtsalt sealt tööriist.
+
+199
+00:12:08.850 --> 00:12:12.170
+Nagu kuulsime,
+suudavad targad masinad aidata
+
+200
+00:12:12.170 --> 00:12:16.290
+ja asendada inimesi mitmetes
+ülesannetes. Olgu selleks
+
+201
+00:12:16.290 --> 00:12:18.750
+siis liiklusolukordade hindamine,
+
+202
+00:12:18.850 --> 00:12:23.230
+puidu tuvastamine ja loendamine
+või dokumentidel oleva info lugemine
+
+203
+00:12:23.230 --> 00:12:26.929
+ja võrdlemine. Öeldakse,
+et inimese tasemel
+
+204
+00:12:26.929 --> 00:12:31.170
+või inimesest veelgi targem
+tehisintellekt on viimane leiutis,
+
+205
+00:12:31.410 --> 00:12:35.210
+mida inimesel on vaja teha.
+Tehisintellekt on inimesest palju
+
+206
+00:12:35.210 --> 00:12:39.790
+kiirem andmete töötlemisel
+ning ei vaja kunagi puhkust. Seega,
+
+207
+00:12:40.030 --> 00:12:42.890
+kui tehisintellekt on sama tark kui
+inimesed,
+
+208
+00:12:42.990 --> 00:12:45.510
+siis suudab ta ennast juba ise
+paremaks arendada
+
+209
+00:12:45.610 --> 00:12:49.230
+ja tõenäoliselt palju kiiremini,
+kui inimesed seda suudaks.
+
+210
+00:12:49.970 --> 00:12:53.050
+Nüüd aga vaatame,
+milliseid tundeid tekitavad Marteni
+
+211
+00:12:53.150 --> 00:12:58.680
+ja Martele ideed ekspertides
+ja ettevõtetes.
+
+212
+00:12:58.780 --> 00:13:03.600
+No minu idee on moosi tegemise masin
+ja siis pärast veel mingeid teisi
+
+213
+00:13:03.600 --> 00:13:08.100
+selliseid. Mingitest puuvilladest
+või asjade tegemise masinad.
+
+214
+00:13:08.600 --> 00:13:12.020
+Mis on moosi tegemise juures see,
+mida saab masinaga asendada,
+
+215
+00:13:12.120 --> 00:13:16.020
+mida vanaema siiani teeb? Näiteks,
+et sa ei pea mingi ühes purgis
+
+216
+00:13:16.020 --> 00:13:19.780
+selle mingi moosi katki ja
+siis paned mingisse potti,
+
+217
+00:13:20.080 --> 00:13:23.020
+et keeta seda ja
+siis paned veel mingisse järgmisesse
+
+218
+00:13:23.120 --> 00:13:26.140
+purki ja siis pead veel mingi,
+ma ei tea, mida tegema. Okei,
+
+219
+00:13:26.240 --> 00:13:28.940
+ja kuidas see masin seda teeb?
+Minu masin on selline,
+
+220
+00:13:29.040 --> 00:13:32.320
+et sa nagu paned selle pliidi peale
+ja
+
+221
+00:13:32.320 --> 00:13:37.760
+siis sa nagu seal masina sees mingi
+sellise uhmri moodi asjaga teed
+
+222
+00:13:37.760 --> 00:13:42.580
+maasikad või asjad katki ja
+siis see sama asi keedab ära ka selle
+
+223
+00:13:42.580 --> 00:13:46.860
+ja siis sa saad kuskile purki panna
+otse. Okei, väga hea. Ja
+
+224
+00:13:46.860 --> 00:13:50.820
+siis saab mingi mahlamasinaga midagi
+pärast teha. Ma arvan,
+
+225
+00:13:51.140 --> 00:13:56.880
+et sellele oleks turgu küll,
+kui on inimeste selline üldine
+
+226
+00:13:56.880 --> 00:14:01.179
+ökolaine, et, et oma koduaiast
+või kodumetsast koju,
+
+227
+00:14:01.300 --> 00:14:05.280
+et asju ise moosi teha, ma arvan,
+et see läheb jälle ülesse.
+
+228
+00:14:05.380 --> 00:14:07.220
+Enamik ei oska ka.
+
+229
+00:14:07.320 --> 00:14:10.500
+Ma arvan,
+sellise idee puhul mina soovitakski
+
+230
+00:14:10.500 --> 00:14:13.860
+sul jah,
+rääkida erineva vanusega inimestega
+
+231
+00:14:13.860 --> 00:14:16.440
+ja võib -olla
+ka linnas elavate inimestega,
+
+232
+00:14:16.540 --> 00:14:20.300
+maal elavate inimestega ja saada,
+saada paremini aru sellest, et,
+
+233
+00:14:20.300 --> 00:14:25.480
+et kui lai selle toote ostjaskond
+või tarbijaskond võiks olla ja,
+
+234
+00:14:25.480 --> 00:14:28.060
+ja sealt võib -olla veel ideed
+ka toote sise või
+
+235
+00:14:28.160 --> 00:14:31.600
+siis toote enda disainimiseks on see,
+et, et millised funktsioonid on
+
+236
+00:14:31.700 --> 00:14:34.025
+vajalikud. Et
+
+237
+00:14:37.830 --> 00:14:42.270
+see on kindlasti noortel leiutajatel
+väga suur murekoht, et näed,
+
+238
+00:14:42.270 --> 00:14:43.930
+neil on idee,
+
+239
+00:14:44.030 --> 00:14:47.330
+väga kihtid ideed ja tooted,
+aga nad ei ole leidnud kohta,
+
+240
+00:14:47.430 --> 00:14:51.130
+kus jõuaks inimestele
+ja turule sellisel kujul,
+
+241
+00:14:51.170 --> 00:14:53.330
+et nad näeksid
+ja neil oleks võimalik neid ka osta.
+
+242
+00:14:53.430 --> 00:14:59.650
+Mul on väga täpselt teada,
+et mul oli kolmandas klassis oli
+
+243
+00:14:59.650 --> 00:15:03.550
+kolmandast kuni neljanda klassini oli
+meil tööõpetuse ring,
+
+244
+00:15:03.650 --> 00:15:08.630
+tööõpetuse ringis hakkasin
+siis tegema võinuge ja
+
+245
+00:15:08.630 --> 00:15:11.610
+siis ma mõtlesin, et
+mis ma nende võinugadega teen,
+
+246
+00:15:11.710 --> 00:15:14.710
+et hästi -hästi palju sai neid,
+aga ma ei leidnud ühtegi kohta,
+
+247
+00:15:14.810 --> 00:15:17.530
+kus neid müüa.
+Sellepärast mul siiamaani ema
+
+248
+00:15:17.630 --> 00:15:20.570
+arvatavasti kingib seda
+sünnipäevadeks oma sõbrannadele juba
+
+249
+00:15:20.670 --> 00:15:24.870
+nagu mitukümmend aastat hiljem.
+Aga kui oleks mul olnud selline koht
+
+250
+00:15:24.870 --> 00:15:26.110
+või äpp,
+
+251
+00:15:26.210 --> 00:15:28.810
+kus ma oleks selle üles pannud,
+siis ma oleks kindlasti leidnud
+
+252
+00:15:28.910 --> 00:15:31.050
+ka ostjad.
+
+253
+00:15:31.150 --> 00:15:37.130
+Kõigepealt pead sa arvestama iseenda
+tugevuse
+
+254
+00:15:37.130 --> 00:15:40.910
+ja sooviga panna see teekond lõpuni
+välja.
+
+255
+00:15:42.730 --> 00:15:48.310
+Teiseks tasub teha ikkagi korralik
+turu -uuring, see sinu äpi mõte,
+
+256
+00:15:48.310 --> 00:15:53.570
+et kas on turgu,
+kuidas noored vaatavad sellele,
+
+257
+00:15:53.570 --> 00:15:56.870
+et nad hakkavad tooteid tegema
+ja müüma sinu keskkonnas,
+
+258
+00:15:56.970 --> 00:16:01.130
+kas on ostjaid
+ja kuidas sa saad seda viia
+
+259
+00:16:01.130 --> 00:16:07.450
+nii rahvusvaheliseks kui sina tahad.
+Siis tee valmis prototüüp
+
+260
+00:16:07.450 --> 00:16:12.190
+ja ole valmis igal hetkel,
+absoluutselt igal hetkel vastama
+
+261
+00:16:12.190 --> 00:16:19.810
+kahele küsimusele. Kas ma lähen edasi
+või ma proovin oma äri
+
+262
+00:16:19.810 --> 00:16:23.730
+ja toodet muuta turule vastavaks,
+sest see,
+
+263
+00:16:23.930 --> 00:16:27.730
+mis mul algselt plaanis oli,
+see sellisel kujul ei lenda.
+
+264
+00:16:28.830 --> 00:16:32.310
+Digitooted ei saa kunagi valmis,
+alati uuendad neid,
+
+265
+00:16:32.470 --> 00:16:35.130
+alati parandad neid, alati on asju,
+mida ära võtta, alati on asju,
+
+266
+00:16:35.230 --> 00:16:38.250
+mida juurde teha,
+sest sinu kasutajad kasvavad,
+
+267
+00:16:38.350 --> 00:16:42.370
+nende vajadused kasvavad
+ja sa pead vaatama, mida parendada.
+
+268
+00:16:42.370 --> 00:16:45.350
+Et ja mis on äge veel digitootes,
+on see,
+
+269
+00:16:45.450 --> 00:16:47.650
+et kui sa alguses tuled turule,
+siis sa teed võib -olla võimalikult
+
+270
+00:16:47.750 --> 00:16:51.390
+vähe, sa teed niimoodi minimum viable
+product 'i ehk
+
+271
+00:16:51.390 --> 00:16:55.830
+siis kõige miinimumi core, mis on ja
+siis selle peale hakkad kasvatama
+
+272
+00:16:55.830 --> 00:16:58.190
+ja kui sa valideerid seda pidevalt
+kasutage, siis sa tead,
+
+273
+00:16:58.290 --> 00:17:01.730
+et sa lähed õigele teele ja
+siis sa järjest lähed nagu suuremaks,
+
+274
+00:17:01.830 --> 00:17:04.390
+mis sa kogu aeg ehitad juurde ja
+siis sa saad minna
+
+275
+00:17:04.490 --> 00:17:10.090
+ja testida neid oma kasutajate peal
+ja selle pealt saad tagasisidet,
+
+276
+00:17:11.010 --> 00:17:14.150
+kas sa tahad midagi muud oma
+vaadetes, kas sa tahad mida,
+
+277
+00:17:14.250 --> 00:17:16.650
+kas su toode peaks olema natuke
+teistsugune,
+
+278
+00:17:16.750 --> 00:17:20.170
+äkki seal ei olegi muud board 'i
+vaja, võib -olla seal on nagu muu,
+
+279
+00:17:20.270 --> 00:17:24.050
+muud board 'imine on peamine asi.
+Võib -olla sealt juurde tuleb see,
+
+280
+00:17:24.150 --> 00:17:27.009
+et kuidas omavahel saab hakata
+koostööd tegema,
+
+281
+00:17:27.109 --> 00:17:31.750
+saab ühisprojekte teha,
+võib -olla saab koos ideetada
+
+282
+00:17:31.750 --> 00:17:35.070
+ajurünnakuid teha või midagi sellist,
+et, et sa ei tea kunagi,
+
+283
+00:17:35.170 --> 00:17:39.109
+et sa võid alustada ühte ühe projekti
+tegemistega, et nagu natuke muutub
+
+284
+00:17:39.109 --> 00:17:40.630
+ja see on okei.
+
+285
+00:17:40.730 --> 00:17:42.769
+Et see,
+et sa ei tohi jääda väga kinni,
+
+286
+00:17:42.869 --> 00:17:46.210
+et mina tean, mis mina tahan,
+mina tean, et see peab nii olema,
+
+287
+00:17:46.310 --> 00:17:50.490
+sest tegelikult me ei tea.
+Ja need kasutajad on need, kes sulle
+
+288
+00:17:50.490 --> 00:17:54.630
+selle tee näitavad. Kuhu minna?
+
+289
+00:18:05.869 --> 00:18:08.330
+Tere lapsed,
+
+290
+00:18:08.430 --> 00:18:15.790
+tänase päeva ülesanne on järgmine,
+ära hinnata, mitu notti
+
+291
+00:18:15.790 --> 00:18:18.750
+või palki on selles virnas.
+
+292
+00:18:18.850 --> 00:18:21.830
+Teil on variant lugeda kokku,
+
+293
+00:18:21.930 --> 00:18:26.510
+aga see vist ilmselt võtaks väga kaua
+aega, nii et katsume pigem hinnata,
+
+294
+00:18:26.510 --> 00:18:30.350
+kui palju võiks olla. Kakssada viis,
+
+295
+00:18:31.190 --> 00:18:34.210
+sada viiskümmend seitse,
+
+296
+00:18:34.310 --> 00:18:37.850
+kakssada kakskümmend kuus.
+
+297
+00:18:39.990 --> 00:18:44.950
+No väga head pakkumised olid,
+aga nad jäid natukene alla sellele
+
+298
+00:18:44.950 --> 00:18:49.210
+päris mahule, et kui me nüüd
+siis pildi järgi tuvastasime,
+
+299
+00:18:49.350 --> 00:18:52.310
+siis me saime kolmsada viiskümmend
+seitse. Sain vahepeal,
+
+300
+00:18:52.410 --> 00:18:56.950
+sain kolmesaja lähedale, mõtlesin,
+et äkki ma
+
+301
+00:18:56.950 --> 00:19:02.230
+siis panen kolmsada viiskümmend, aga
+siis ma mõtlesin,
+
+302
+00:19:02.490 --> 00:19:05.650
+et siin kindlasti ei ole vist
+nii palju.
+
+303
+00:19:05.750 --> 00:19:08.030
+No oma sisetunnet võib alati
+usaldada,
+
+304
+00:19:08.130 --> 00:19:13.150
+ma seda julgustan teil rohkem tegema,
+sellepärast et tihtipeale see
+
+305
+00:19:13.150 --> 00:19:18.950
+sisetunne ütleb teile õige vastuse
+ära. Aga selleks, et te ei pea arvama
+
+306
+00:19:18.950 --> 00:19:22.710
+ja te ei pea hoopi pakkuma,
+olemegi meie loonud lahenduse, mis
+
+307
+00:19:22.710 --> 00:19:27.570
+siis ühe minutiga sisuliselt sa teed
+selle pildi ja saad
+
+308
+00:19:27.570 --> 00:19:31.570
+selle tulemuse koheselt kätte. Ja
+mis on hästi oluline,
+
+309
+00:19:32.090 --> 00:19:36.350
+et me ei tee ainult siis nii -öelda,
+me ei loe kokku mitu, mitu palki
+
+310
+00:19:36.350 --> 00:19:39.570
+või mitu notti selles virnas on, vaid
+ka me mõõdame täpselt,
+
+311
+00:19:39.670 --> 00:19:42.850
+mis on nende diameetrid ja see
+siis võimaldab juba tootjatel
+
+312
+00:19:42.950 --> 00:19:45.290
+paremini otsustada,
+et kas sellest tuleks mööblit teha
+
+313
+00:19:45.390 --> 00:19:48.150
+või sellest tuleks.
+
+314
+00:19:48.250 --> 00:19:55.230
+Küttepuud teha või midagi kolmandat,
+et võimaldame hinnata oluliselt
+
+315
+00:19:55.230 --> 00:20:00.510
+kiiremini ja täpsemini.
+Ja samamoodi kindlasti on hästi
+
+316
+00:20:00.510 --> 00:20:02.450
+oluline,
+et need andmed on kõik digitaalselt
+
+317
+00:20:02.550 --> 00:20:05.050
+alati olemas
+ja neid on võimalik kontrollida,
+
+318
+00:20:05.150 --> 00:20:09.090
+sest nagu me kõiki teame,
+siis üks pilt ütleb ju rohkem kui
+
+319
+00:20:09.090 --> 00:20:12.650
+tuhat sõna, siis samamoodi toimib
+ka meie lahendus,
+
+320
+00:20:12.790 --> 00:20:16.630
+et tegelikult see pilt annab palju
+rohkem infot. Nagu
+
+321
+00:20:21.010 --> 00:20:24.890
+ka tänane katse näitas,
+pole kõhutunde pealt võimalik täpseid
+
+322
+00:20:24.890 --> 00:20:28.250
+otsuseid teha.
+Andmed aitavad meil olla otsustamisel
+
+323
+00:20:28.250 --> 00:20:31.310
+targemad
+ja masinad aitavad neid andmeid
+
+324
+00:20:31.310 --> 00:20:36.130
+kiiremini otsida ja analüüsida.
+Kui silm ei suuda koheselt haarata,
+
+325
+00:20:36.290 --> 00:20:40.330
+kui palju palka on virnas,
+siis targa masina abil on see arvutus
+
+326
+00:20:40.330 --> 00:20:45.010
+kiire tulema. Täna saime teada,
+et masinõpe teeb meie igapäevaelu
+
+327
+00:20:45.010 --> 00:20:49.450
+toimingud mugavamaks ja lihtsamaks.
+Järgmises osas aga uurime,
