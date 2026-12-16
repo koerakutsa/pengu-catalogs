@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6156,
+  "wanted": 6153,
   "pending": 0,
-  "batch_written": 3,
-  "batch_removed": 0,
-  "last_key": "catalog/movie/eesti-otsing/search=moem.json",
-  "ts": 1797394384
+  "batch_written": 0,
+  "batch_removed": 3,
+  "last_key": "catalog/series/eesti-otsing/search=alpi.json",
+  "ts": 1797402508
 }
