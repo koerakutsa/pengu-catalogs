@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6153,
+  "wanted": 6149,
   "pending": 0,
-  "batch_written": 0,
-  "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=alpi.json",
-  "ts": 1797402508
+  "batch_written": 105,
+  "batch_removed": 43,
+  "last_key": "catalog/series/eesti-otsing/search=xxvi.json",
+  "ts": 1797433601
 }
