@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6160,
+  "wanted": 6142,
   "pending": 0,
-  "batch_written": 9,
-  "batch_removed": 0,
-  "last_key": "catalog/series/eesti-otsing/search=arma.json",
-  "ts": 1797617122
+  "batch_written": 45,
+  "batch_removed": 24,
+  "last_key": "catalog/series/eesti-otsing/search=vall.json",
+  "ts": 1797674156
 }
