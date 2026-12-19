@@ -2,8 +2,8 @@
   "complete": true,
   "wanted": 6145,
   "pending": 0,
-  "batch_written": 12,
-  "batch_removed": 0,
-  "last_key": "catalog/series/eesti-otsing/search=tõni.json",
-  "ts": 1797692187
+  "batch_written": 18,
+  "batch_removed": 3,
+  "last_key": "catalog/series/eesti-otsing/search=öökü.json",
+  "ts": 1797701679
 }
