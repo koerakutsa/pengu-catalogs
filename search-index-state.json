@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6142,
+  "wanted": 6145,
   "pending": 0,
-  "batch_written": 45,
-  "batch_removed": 24,
-  "last_key": "catalog/series/eesti-otsing/search=vall.json",
-  "ts": 1797674156
+  "batch_written": 12,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=tõni.json",
+  "ts": 1797692187
 }
