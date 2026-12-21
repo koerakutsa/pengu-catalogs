@@ -1,14 +1,14 @@
 {
   "last": [
     "series",
-    "duoplay:11412:ep:8"
+    "duoplay:11708:ep:1"
   ],
-  "stream_head": "21f896ebf16e35b42fcd07b9a2b6bc4957220e5e",
+  "stream_head": "20fdfd6bf7a3fb65e8efca8a327214a1f8322124",
   "priority_version": 2,
   "urgent": [],
-  "missing": 6746,
-  "resolved": 0,
-  "empty": 300,
+  "missing": 6762,
+  "resolved": 4,
+  "empty": 296,
   "errors": 0,
-  "ts": 1797788795
+  "ts": 1797853115
 }
