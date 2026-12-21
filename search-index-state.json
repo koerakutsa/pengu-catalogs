@@ -2,8 +2,8 @@
   "complete": true,
   "wanted": 6142,
   "pending": 0,
-  "batch_written": 155,
-  "batch_removed": 55,
-  "last_key": "catalog/series/eesti-otsing/search=õnne.json",
-  "ts": 1797852848
+  "batch_written": 0,
+  "batch_removed": 0,
+  "last_key": null,
+  "ts": 1797878414
 }
