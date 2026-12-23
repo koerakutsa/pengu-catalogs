@@ -3,12 +3,12 @@
     "series",
     "duoplay:12220:ep:9"
   ],
-  "stream_head": "84c36c1053052ad014fd79b76f17579fba97a48f",
+  "stream_head": "a4cefc5250e5d6cc067e02b34a7f2ceea6f5b638",
   "priority_version": 2,
   "urgent": [],
-  "missing": 6806,
-  "resolved": 0,
-  "empty": 300,
+  "missing": 6928,
+  "resolved": 14,
+  "empty": 286,
   "errors": 0,
-  "ts": 1798024327
+  "ts": 1798043373
 }
