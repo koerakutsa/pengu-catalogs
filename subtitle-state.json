@@ -1,14 +1,14 @@
 {
   "last": [
     "series",
-    "duoplay:1952:ep:12"
+    "duoplay:2556:ep:26"
   ],
-  "stream_head": "cdec55da21f4ed24408d4f172065766adbad613c",
+  "stream_head": "3482355cec77d6e2aa2bbfe781f1948f999e61a0",
   "priority_version": 2,
   "urgent": [],
   "missing": 6943,
-  "resolved": 3,
-  "empty": 297,
+  "resolved": 1,
+  "empty": 299,
   "errors": 0,
-  "ts": 1798129069
+  "ts": 1798140944
 }
