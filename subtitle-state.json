@@ -1,14 +1,14 @@
 {
   "last": [
     "series",
-    "duoplay:1890:ep:19"
+    "duoplay:1940:ep:353"
   ],
-  "stream_head": "92616ce65e169f4ac9018e93345b5c8101796a57",
+  "stream_head": "0ddceafe6b111652477dbc0dea307f321db5a43a",
   "priority_version": 2,
   "urgent": [],
-  "missing": 6921,
-  "resolved": 2,
-  "empty": 298,
+  "missing": 6942,
+  "resolved": 10,
+  "empty": 290,
   "errors": 0,
-  "ts": 1798054621
+  "ts": 1798110995
 }
