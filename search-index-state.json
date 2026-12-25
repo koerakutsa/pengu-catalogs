@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6167,
+  "wanted": 6173,
   "pending": 0,
-  "batch_written": 54,
+  "batch_written": 28,
   "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=saat.json",
-  "ts": 1798197740
+  "last_key": "catalog/series/eesti-otsing/search=tuvi.json",
+  "ts": 1798215711
 }
