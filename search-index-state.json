@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6192,
+  "wanted": 6198,
   "pending": 0,
-  "batch_written": 61,
-  "batch_removed": 6,
-  "last_key": "catalog/series/eesti-otsing/search=sini.json",
-  "ts": 1798299479
+  "batch_written": 12,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=sõsa.json",
+  "ts": 1798308126
 }
