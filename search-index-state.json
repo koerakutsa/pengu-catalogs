@@ -2,8 +2,8 @@
   "complete": true,
   "wanted": 6179,
   "pending": 0,
-  "batch_written": 21,
-  "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=kirg.json",
-  "ts": 1798226273
+  "batch_written": 0,
+  "batch_removed": 0,
+  "last_key": null,
+  "ts": 1798282079
 }
