@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6198,
+  "wanted": 6214,
   "pending": 0,
-  "batch_written": 12,
-  "batch_removed": 0,
-  "last_key": "catalog/series/eesti-otsing/search=sõsa.json",
-  "ts": 1798308126
+  "batch_written": 82,
+  "batch_removed": 18,
+  "last_key": "catalog/series/eesti-otsing/search=vana.json",
+  "ts": 1798369208
 }
