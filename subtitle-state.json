@@ -1,9 +1,9 @@
 {
   "last": [
     "series",
-    "duoplay:516:ep:43"
+    "duoplay:5826:ep:1191"
   ],
-  "stream_head": "deace7b893e0fe79334c4040e61d31e55e685bd5",
+  "stream_head": "b142569a78a97756ebcc3e563967c8773621f822",
   "priority_version": 2,
   "urgent": [
     [
@@ -11,9 +11,9 @@
       "duoplay:5626:ep:1"
     ]
   ],
-  "missing": 6988,
-  "resolved": 29,
-  "empty": 270,
+  "missing": 6966,
+  "resolved": 0,
+  "empty": 299,
   "errors": 1,
-  "ts": 1798369606
+  "ts": 1798387232
 }
