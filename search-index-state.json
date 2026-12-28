@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6221,
+  "wanted": 6248,
   "pending": 0,
-  "batch_written": 34,
-  "batch_removed": 3,
-  "last_key": "catalog/series/eesti-otsing/search=ülep.json",
-  "ts": 1798396027
+  "batch_written": 120,
+  "batch_removed": 9,
+  "last_key": "catalog/series/eesti-otsing/search=öökü.json",
+  "ts": 1798462237
 }
