@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6266,
+  "wanted": 6269,
   "pending": 0,
-  "batch_written": 54,
-  "batch_removed": 15,
-  "last_key": "catalog/series/eesti-otsing/search=tegu.json",
-  "ts": 1798545750
+  "batch_written": 27,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=blue.json",
+  "ts": 1798563766
 }
