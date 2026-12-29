@@ -1,8 +1,8 @@
 {
   "complete": false,
-  "existing": 35769,
+  "existing": 35755,
   "missing": 329,
-  "batch_resolved": 18,
+  "batch_resolved": 17,
   "batch_external": 0,
   "batch_empty": 324,
   "batch_errors": 5,
@@ -12,5 +12,5 @@
     "movie"
   ],
   "prefer": "duoplay,err",
-  "ts": 1798563830
+  "ts": 1798577138
 }
