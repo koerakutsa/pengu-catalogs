@@ -1,9 +1,9 @@
 {
   "last": [
     "series",
-    "duoplay:7585:ep:2"
+    "duoplay:8024:ep:13"
   ],
-  "stream_head": "631ce97e5e0a0fd0650cca16d0b16be5db50f8cb",
+  "stream_head": "13e32c9fd1d1e75d82134b26974a8f90cdf12b4f",
   "priority_version": 2,
   "urgent": [
     [
@@ -11,9 +11,9 @@
       "duoplay:5626:ep:1"
     ]
   ],
-  "missing": 7025,
-  "resolved": 0,
-  "empty": 299,
+  "missing": 7048,
+  "resolved": 8,
+  "empty": 291,
   "errors": 1,
-  "ts": 1798649727
+  "ts": 1798661710
 }
