@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6278,
+  "wanted": 6283,
   "pending": 0,
-  "batch_written": 36,
-  "batch_removed": 6,
-  "last_key": "catalog/series/eesti-otsing/search=veid.json",
-  "ts": 1798577067
+  "batch_written": 66,
+  "batch_removed": 13,
+  "last_key": "catalog/series/eesti-otsing/search=ukra.json",
+  "ts": 1798630502
 }
