@@ -2,8 +2,8 @@
   "complete": true,
   "wanted": 6283,
   "pending": 0,
-  "batch_written": 66,
-  "batch_removed": 13,
-  "last_key": "catalog/series/eesti-otsing/search=ukra.json",
-  "ts": 1798630502
+  "batch_written": 0,
+  "batch_removed": 0,
+  "last_key": null,
+  "ts": 1798649476
 }
