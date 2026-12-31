@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6278,
+  "wanted": 6247,
   "pending": 0,
-  "batch_written": 46,
-  "batch_removed": 15,
-  "last_key": "catalog/series/eesti-otsing/search=saat.json",
-  "ts": 1798661430
+  "batch_written": 109,
+  "batch_removed": 52,
+  "last_key": "catalog/series/eesti-otsing/search=üksk.json",
+  "ts": 1798718341
 }
