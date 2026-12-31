@@ -2,8 +2,8 @@
   "complete": true,
   "wanted": 6256,
   "pending": 0,
-  "batch_written": 31,
-  "batch_removed": 0,
-  "last_key": "catalog/series/eesti-otsing/search=tule.json",
-  "ts": 1798736701
+  "batch_written": 27,
+  "batch_removed": 6,
+  "last_key": "catalog/series/eesti-otsing/search=ring.json",
+  "ts": 1798749038
 }
