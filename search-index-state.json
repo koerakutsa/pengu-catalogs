@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6256,
+  "wanted": 6227,
   "pending": 0,
-  "batch_written": 27,
-  "batch_removed": 6,
-  "last_key": "catalog/series/eesti-otsing/search=ring.json",
-  "ts": 1798749038
+  "batch_written": 166,
+  "batch_removed": 66,
+  "last_key": "catalog/series/eesti-otsing/search=värv.json",
+  "ts": 1798805512
 }
