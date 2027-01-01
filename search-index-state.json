@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "wanted": 6227,
+  "wanted": 6234,
   "pending": 0,
-  "batch_written": 166,
-  "batch_removed": 66,
-  "last_key": "catalog/series/eesti-otsing/search=värv.json",
-  "ts": 1798805512
+  "batch_written": 22,
+  "batch_removed": 0,
+  "last_key": "catalog/series/eesti-otsing/search=maah.json",
+  "ts": 1798823590
 }
