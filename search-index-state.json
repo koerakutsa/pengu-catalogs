@@ -2,8 +2,8 @@
   "complete": true,
   "wanted": 6234,
   "pending": 0,
-  "batch_written": 22,
+  "batch_written": 0,
   "batch_removed": 0,
-  "last_key": "catalog/series/eesti-otsing/search=maah.json",
-  "ts": 1798823590
+  "last_key": null,
+  "ts": 1798836200
 }
